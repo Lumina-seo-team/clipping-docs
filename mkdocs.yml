@@ -1,0 +1,5 @@
+site_name: Short-Form Clipping Distribution Notes
+nav:
+  - Home: index.md
+  - Short-Form Distribution: short-form-distribution.md
+  - Clipping Services: clipping-services.md
